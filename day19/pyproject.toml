@@ -1,0 +1,16 @@
+[project]
+name = "day19"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "groq>=1.7.0",
+    "langchain>=1.4.0",
+    "python-dotenv>=1.2.3",
+]
+
+[tool.uv.workspace]
+members = [
+    "menu.py",
+]

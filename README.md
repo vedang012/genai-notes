@@ -121,3 +121,54 @@ User Question --> LLM --> Response --> Tool Call --> Python Tool --> Observation
 - Started LangGraph
 - Learned about State, Nodes, Edges
 - Implemented LangGraph in a simple python loop
+
+### Day 19
+
+- Mini Project
+- Built a Restaurant AI Agent using LangGraph
+- Loop : 
+
+User Query
+    │
+    ▼
+┌─────────────┐
+│     LLM     │
+└──────┬──────┘
+       │
+       ▼
+  Valid Query?
+    │       │
+   Yes      No
+    │       │
+    ▼       ▼
+┌────────┐  ┌─────────────┐
+│  Order │  │  New Query  │
+└───┬────┘  └──────┬──────┘
+    │              │
+    │              └──────────────┐
+    │                             │
+    ▼                             │
+Order Successful?                 │
+    │       │                     │
+   Yes      No                    │
+    │       │                     │
+    │       └──────► New Query ───┘
+    ▼
+┌─────────────┐
+│    Cook     │
+└──────┬──────┘
+       │
+       ▼
+ Cooking Successful?
+    │          │
+   Yes         No
+    │          │
+    ▼          └──────► New Query
+┌─────────────┐
+│    Serve    │
+└──────┬──────┘
+       │
+       ▼
+      END
+
+- Used Groq as LLM API
