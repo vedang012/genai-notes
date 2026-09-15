@@ -131,3 +131,6 @@ User Question --> LLM --> Response --> Tool Call --> Python Tool --> Observation
 <img src="./day19/mermaid-diagram.png" alt="Restaurant AI Agent Flow" width="600" height="450">
 
 - Used Groq as LLM API
+
+### Day19 - 2
+- Improved the mini project and took it to new heights
