@@ -25,7 +25,7 @@ This repository serves as my personal knowledge base where I document concepts, 
 
 ### Day 4
 
-- Learned about **Pydentic and JSON**
+- Learned about **Pydantic and JSON**
 - Learned about LLM response type
 
 ### Day 5
@@ -91,20 +91,20 @@ User Question --> LLM --> Response --> Tool Call --> Python Tool --> Observation
 
 ### Day 14
 
-- Learned about HNSW indexing algorithm (Hierarchical Navigable Small Words)
+- Learned about HNSW indexing algorithm (Hierarchical Navigable Small World)
 - Learned about qdrant filter based search
 - Implemented filter based search in a RAG system
 - Generated LLM response with the retrieved context and Groq API
 
 ### Day 15
 
-- Learned about chunking and it's importance
+- Learned about chunking and its importance
 - Learned about different chunking techniques
 - Implemented Fixed size, Paragraph and Recursive chunking using langchain_text_splitters
 
 ### Day 16
 
-- Learned about Rag Evaluation
+- Learned about RAG Evaluation
 - It's techniques 
 - LLM as a judge
 - Precision, Accuracy, Faithfulness, Correctness, Relevence
