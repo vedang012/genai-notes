@@ -115,3 +115,9 @@ User Question --> LLM --> Response --> Tool Call --> Python Tool --> Observation
 - Used Tavily to create web search tool
 - Created calculator tool
 - The agent uses these tools and Groq LLM API to answer user's questions
+
+### Day 18
+
+- Started LangGraph
+- Learned about State, Nodes, Edges
+- Implemented LangGraph in a simple python loop
