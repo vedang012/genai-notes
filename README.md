@@ -116,21 +116,42 @@ User Question --> LLM --> Response --> Tool Call --> Python Tool --> Observation
 - Created calculator tool
 - The agent uses these tools and Groq LLM API to answer user's questions
 
-### Day 18
+### Day 18 & Day 19
 
 - Started LangGraph
 - Learned about State, Nodes, Edges
 - Implemented LangGraph in a simple python loop
+- Learned about conditional edges and entire langgraph workflow.
 
-### Day 19
 
-- Mini Project
-- Built a Restaurant AI Agent using LangGraph
-- Loop : 
+### Day 20
 
-<img src="./day19/mermaid-diagram.png" alt="Restaurant AI Agent Flow" width="600" height="450">
+- Created a Restaurant Food Delivery Agent
+- Orchastreted the entire workflow using LangGraph
+- Used Groq LLM to generate a response
+- Nodes:
+    1. take_order
+    2. LLM_response
+    3. cooking
+    4. delivery_partner
+    5. refund
 
-- Used Groq as LLM API
 
-### Day19 - 2
-- Improved the mini project and took it to new heights
+```mermaid
+flowchart TD
+    START([START]) --> take_order[take_order]
+
+    take_order -->|valid order| LLM_response[LLM_response]
+    take_order -->|try another order| take_order
+    take_order -->|quit| END([END])
+
+    LLM_response --> cooking[cooking]
+
+    cooking -->|cooking passed| delivery_partner[delivery_partner]
+    cooking -->|cooking failed| refund[refund]
+
+    delivery_partner -->|partner available; deliver in 5 seconds| END
+    delivery_partner -->|partner unavailable| refund
+
+    refund --> END
+```
