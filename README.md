@@ -155,3 +155,8 @@ flowchart TD
 
     refund --> END
 ```
+
+### Day 21
+
+- Created a Customer Support Agent system for quick commerce application
+- Used LangGraph, Groq
