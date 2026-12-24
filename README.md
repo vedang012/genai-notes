@@ -160,3 +160,8 @@ flowchart TD
 
 - Created a Customer Support Agent system for quick commerce application
 - Used LangGraph, Groq
+
+### Day 22 
+
+- Learned about MCP Architecture - MCP Host, MCP Client, MCP Server
+- Created an MCP Server and used it on ChatGPT
